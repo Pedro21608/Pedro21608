@@ -93,7 +93,7 @@ Me chamo Pedro Sales, tenho 18 anos e sou natural de São Paulo. Concluí o ensi
 
 ### 🎬 Criação de Conteúdo
 <p>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-original.svg" />
+    <img alt="Adobe Premiere" title="Adobe Premiere" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/premierepro/premierepro-original.svg" />
     <img alt="Adobe Photoshop" title="Adobe Photoshop" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" />
     <img alt="Adobe After Effects" title="Adobe After Effects" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aftereffects/aftereffects-original.svg" />
 </p>
