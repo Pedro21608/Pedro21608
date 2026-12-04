@@ -63,6 +63,8 @@ Me chamo Pedro Sales, tenho 18 anos e sou natural de São Paulo. Concluí o ensi
 <p>
     <img alt="Flutter" title="Flutter" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" />
     <img alt="Dart" title="Dart" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" />
+    <img alt="Java" title="Java" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" /> 
+    <img alt="Android Studio" title="Android Studio" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" />      
 </p>
 
 <sub>Flutter · Dart</sub>
